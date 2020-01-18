@@ -1,1 +1,1 @@
-Welcome to the info wiki!
+info@laurelrental.com
